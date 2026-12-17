@@ -1,5 +1,5 @@
-# Name: Irfan Ansari
-# Roll Number: RU-25-10600
+# Name: Parth raghuwanshi
+# Roll Number: RU-25-10953
 # Unit: 2
 # Question: 2.2
 
